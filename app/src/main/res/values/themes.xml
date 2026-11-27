@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DisasterNet" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#0D2C3A</item>
+        <item name="android:navigationBarColor">#0D2C3A</item>
+    </style>
+</resources>

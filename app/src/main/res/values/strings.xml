@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DisasterNet</string>
+    <string name="app_tagline">Offline-first emergency mesh</string>
+
+    <!-- Status & Badges -->
+    <string name="status_offline_peers">OFFLINE • %1$d peers</string>
+    <string name="status_gateway_peers">GATEWAY ON • %1$d peers</string>
+    <string name="relay_on">Relay ON</string>
+    <string name="relay_off">Relay OFF</string>
+    <string name="messages_queued_count">%1$d messages queued</string>
+    <string name="alerts_reach_participating_only">Alerts reach participating devices only. Not a certified emergency service.</string>
+    <string name="prototype_notice">Lab &amp; drill prototype: Do not treat as a guaranteed replacement for emergency calls or rescue dispatch.</string>
+
+    <!-- Delivery States -->
+    <string name="state_queued">Queued</string>
+    <string name="state_sending">Sending</string>
+    <string name="state_relayed">Relayed</string>
+    <string name="state_delivered">Delivered</string>
+    <string name="state_expired">Expired</string>
+    <string name="state_failed">Failed</string>
+
+    <!-- Trust States -->
+    <string name="trust_discovered">Discovered</string>
+    <string name="trust_unverified">Unverified</string>
+    <string name="trust_verified">Verified</string>
+    <string name="trust_blocked">Blocked</string>
+
+    <!-- Navigation & Home -->
+    <string name="action_send_sos">SEND SOS</string>
+    <string name="action_i_am_safe">I AM SAFE</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_nearby_devices">Nearby devices</string>
+    <string name="nav_resources">Resources</string>
+    <string name="nav_map">Emergency map</string>
+    <string name="nav_mesh_network">Mesh network</string>
+    <string name="nav_sos">SOS</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+
+    <!-- Safe Check-in -->
+    <string name="checkin_dialog_title">Send Private Safe Check-in</string>
+    <string name="checkin_dialog_body">Sends an end-to-end encrypted "I am safe" check-in ONLY to your verified trusted contacts. Never broadcast publicly by default.</string>
+    <string name="checkin_no_trusted_contacts">No verified trusted contacts yet. Pair and verify a contact in Nearby devices first.</string>
+    <string name="checkin_note_label">Optional check-in note</string>
+    <string name="checkin_note_default">I am safe at the moment.</string>
+    <string name="checkin_include_location">Include opt-in location</string>
+    <string name="checkin_send_button">Send Check-in (%1$d contacts)</string>
+
+    <!-- Messages Screen -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_broadcast_channel">Public Mesh Channel</string>
+    <string name="messages_broadcast_subtitle">Visible to all nearby &amp; relay devices</string>
+    <string name="messages_empty">No conversations yet. Connect to a nearby peer or open the Public Mesh Channel.</string>
+    <string name="messages_compose_hint">Type a message (max 4000 chars)…</string>
+    <string name="messages_send">Send</string>
+    <string name="messages_e2ee_verified">End-to-end encrypted (HPKE) • Verified contact</string>
+    <string name="messages_e2ee_unverified">Encrypted, but contact is UNVERIFIED — verify QR or short code before trusting identity</string>
+    <string name="messages_public_warning">Public broadcast: visible to intermediate relay phones</string>
+    <string name="messages_hops_custody">Hop budget: %1$d • Custody peers: %2$d</string>
+    <string name="messages_missing_key_error">Cannot send private encrypted message: peer public key unavailable.</string>
+
+    <!-- Nearby Devices Screen -->
+    <string name="nearby_title">Nearby devices</string>
+    <string name="nearby_my_identity">My Device Identity</string>
+    <string name="nearby_show_qr">Show Verification QR</string>
+    <string name="nearby_permissions_title">Radio &amp; Notification Permissions</string>
+    <string name="nearby_permissions_ok">All required Nearby radio permissions granted.</string>
+    <string name="nearby_permissions_missing">Nearby Bluetooth/Wi-Fi permissions are required to discover and relay offline.</string>
+    <string name="nearby_grant_permissions">Grant Radio Permissions</string>
+    <string name="nearby_start_relay">Start Discovery &amp; Relay</string>
+    <string name="nearby_stop_relay">Stop Radio</string>
+    <string name="nearby_discovered_peers">Discovered Nearby Peers</string>
+    <string name="nearby_connected_peers">Known &amp; Connected Peers</string>
+    <string name="nearby_no_discovered">No peers discovered yet. Ensure Bluetooth &amp; Wi-Fi are turned on.</string>
+    <string name="nearby_no_known">No paired peers stored yet.</string>
+    <string name="nearby_connect">Connect</string>
+    <string name="nearby_disconnect">Disconnect</string>
+    <string name="nearby_verify">Verify</string>
+    <string name="nearby_trust_contact">Trusted Contact</string>
+    <string name="nearby_block">Block</string>
+    <string name="nearby_unblock">Unblock</string>
+    <string name="nearby_open_chat">Chat</string>
+    <string name="pairing_title">Confirm Peer Pairing</string>
+    <string name="pairing_body">Compare this authentication code on both devices before accepting %1$s:</string>
+    <string name="pairing_accept">Codes Match — Accept</string>
+    <string name="pairing_reject">Reject</string>
+    <string name="verify_dialog_title">Verify Contact Identity</string>
+    <string name="verify_dialog_instructions">Compare this 12-character fingerprint code or scan QR face-to-face with %1$s:</string>
+    <string name="verify_mark_verified">Mark Contact Verified</string>
+
+    <!-- Mesh Network Screen -->
+    <string name="mesh_title">Mesh network</string>
+    <string name="mesh_incomplete_warning">Incomplete local topology: shows ONLY direct links and observed relay paths on this device, not a global network map.</string>
+    <string name="mesh_metrics_title">Lab Measurement Metrics</string>
+    <string name="mesh_peers_title">Observed Mesh Nodes</string>
+    <string name="mesh_sent_delivered">Sent: %1$d • Delivered: %2$d • Relayed: %3$d</string>
+    <string name="mesh_ratio_latency">Delivery ratio: %1$s • Median: %2$s • p95: %3$s</string>
+    <string name="mesh_dedup_dropped">Duplicates suppressed: %1$d • Dropped invalid: %2$d • Rate-limited: %3$d</string>
+
+    <!-- SOS Screen -->
+    <string name="sos_title">SOS &amp; Survivor Finder</string>
+    <string name="sos_disclaimer">SOS broadcasts reach participating DisasterNet devices within relay range ONLY. They are unverified community alerts and DO NOT contact 112/911 or guarantee rescue.</string>
+    <string name="sos_category_label">Assistance Needed</string>
+    <string name="sos_cat_medical">Medical</string>
+    <string name="sos_cat_evacuation">Evacuation</string>
+    <string name="sos_cat_food_water">Food / Water</string>
+    <string name="sos_cat_other">Other</string>
+    <string name="sos_details_label">Situation details (optional — visible publicly)</string>
+    <string name="sos_expiry_label">Alert Expiry</string>
+    <string name="sos_location_label">Opt-in Location</string>
+    <string name="sos_precision_off">Location Off</string>
+    <string name="sos_precision_coarse">Rounded (~1 km)</string>
+    <string name="sos_precision_exact">Exact GNSS</string>
+    <string name="sos_fetch_fix">Get GNSS Fix</string>
+    <string name="sos_confirm_title">Confirm SOS Broadcast?</string>
+    <string name="sos_confirm_body">This sends a public, unverified SOS alert to reachable participating phones only. It does NOT notify official emergency services. Continue?</string>
+    <string name="sos_active_alerts">Active SOS Alerts</string>
+    <string name="sos_unverified_badge">UNVERIFIED COMMUNITY ALERT</string>
+    <string name="sos_custody_notice">Stored by %1$d peer(s) — NOT a rescue acknowledgement</string>
+    <string name="sos_cancelled_badge">CANCELLED BY SENDER</string>
+    <string name="sos_cancel_my_alert">Cancel My SOS</string>
+    <string name="sos_official_help_title">Verified Emergency Helplines (Cached)</string>
+    <string name="sos_call_helpline">Dial %1$s</string>
+
+    <!-- Emergency Map Screen -->
+    <string name="map_title">Emergency map</string>
+    <string name="map_route_warning">Do not assume any route or shelter is safe based on old or unverified reports.</string>
+    <string name="map_unavailable_offline">Base vector map unavailable offline — showing coordinates, age, accuracy, and saved pins.</string>
+    <string name="map_download_region">Download Offline Region (Requires Internet)</string>
+    <string name="map_saved_pins">Saved Pins (%1$d)</string>
+    <string name="map_no_pins">No geolocated SOS or resource pins cached yet.</string>
+    <string name="map_attribution">Map data © OpenStreetMap / MapLibre contributors (when pack downloaded)</string>
+
+    <!-- Resource Board Screen -->
+    <string name="resources_title">Resource board</string>
+    <string name="resources_post_new">Post Resource Report</string>
+    <string name="resources_community_label">Community reported</string>
+    <string name="resources_authority_label">Authority verified</string>
+    <string name="resources_privacy_warning">Do not share sensitive private shelter addresses without explicit permission.</string>
+    <string name="resources_cat_all">All</string>
+    <string name="resources_cat_food">Food</string>
+    <string name="resources_cat_water">Water</string>
+    <string name="resources_cat_shelter">Shelter</string>
+    <string name="resources_cat_medical">Medical</string>
+    <string name="resources_cat_power">Power</string>
+    <string name="resources_cat_other">Other</string>
+    <string name="resources_empty">No active unexpired resource reports.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_alias_label">Device Display Alias</string>
+    <string name="settings_save_alias">Save Alias</string>
+    <string name="settings_language">Language / ভাষা / भाषा</string>
+    <string name="settings_relay_toggle">Opt-in Background Relaying</string>
+    <string name="settings_relay_desc">Runs a visible connected-device service so this phone can carry encrypted &amp; SOS packets for neighbors.</string>
+    <string name="settings_duty_cycle">Radio Scanning Duty Cycle</string>
+    <string name="settings_duty_low">Low Power (battery saver)</string>
+    <string name="settings_duty_balanced">Balanced</string>
+    <string name="settings_duty_active">Active Drill (continuous)</string>
+    <string name="settings_emergency_mode">High-Contrast Emergency Mode</string>
+    <string name="settings_emergency_desc">High-contrast dark surfaces, larger typography, and minimal animation.</string>
+    <string name="settings_gateway_title">Optional Internet Gateway (Off by default)</string>
+    <string name="settings_gateway_enable">Enable Opt-in Gateway Sync</string>
+    <string name="settings_gateway_url">Gateway Base URL (HTTPS)</string>
+    <string name="settings_gateway_token">Gateway Bearer Token (stored locally only)</string>
+    <string name="settings_gateway_sync_now">Sync Now</string>
+    <string name="settings_privacy_notice">Privacy &amp; Traffic Analysis Notice: Private chats use HPKE end-to-end encryption, but intermediate relay devices can still observe packet timing, peer links, and message sizes. Public SOS and Resource broadcasts are readable by all participating peers.</string>
+    <string name="settings_data_deletion">Data Deletion Controls</string>
+    <string name="settings_clear_expired">Prune Expired Data</string>
+    <string name="settings_wipe_messages">Delete All Messages &amp; Queue</string>
+    <string name="settings_reset_identity">Reset Cryptographic Identity</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_channel_name">DisasterNet Mesh Relay</string>
+    <string name="notification_channel_desc">Shows active offline peer discovery and message relaying status</string>
+    <string name="notification_relay_title">DisasterNet Relay Active</string>
+    <string name="notification_relay_text">%1$d connected • %2$d queued • Mode: %3$s</string>
+    <string name="notification_stop_action">Stop Relay</string>
+</resources>

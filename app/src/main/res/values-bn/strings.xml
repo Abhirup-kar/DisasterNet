@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ডিজাস্টারনেট</string>
+    <string name="app_tagline">ইন্টারনেট ছাড়াই জরুরি মেশ যোগাযোগ</string>
+
+    <!-- Status & Badges -->
+    <string name="status_offline_peers">অফলাইন • %1$d জন সংযুক্ত</string>
+    <string name="status_gateway_peers">গেটওয়ে চালু • %1$d জন সংযুক্ত</string>
+    <string name="relay_on">রিলে চালু</string>
+    <string name="relay_off">রিলে বন্ধ</string>
+    <string name="messages_queued_count">%1$dটি বার্তা অপেক্ষমাণ</string>
+    <string name="alerts_reach_participating_only">সতর্কবার্তা কেবল অংশগ্রহণকারী ডিভাইসেই পৌঁছায়। এটি কোনো অনুমোদিত জরুরি পরিষেবা নয়।</string>
+    <string name="prototype_notice">প্রোটোটাইপ সতর্কতা: এটি জরুরি কল বা সরকারি উদ্ধার পরিষেবার বিকল্প নয়।</string>
+
+    <!-- Delivery States -->
+    <string name="state_queued">সারিবদ্ধ</string>
+    <string name="state_sending">পাঠানো হচ্ছে</string>
+    <string name="state_relayed">রিলে হয়েছে</string>
+    <string name="state_delivered">পৌঁছেছে</string>
+    <string name="state_expired">মেয়াদোত্তীর্ণ</string>
+    <string name="state_failed">ব্যর্থ</string>
+
+    <!-- Trust States -->
+    <string name="trust_discovered">পাওয়া গেছে</string>
+    <string name="trust_unverified">অযাচাইকৃত</string>
+    <string name="trust_verified">যাচাইকৃত</string>
+    <string name="trust_blocked">ব্লক করা</string>
+
+    <!-- Navigation & Home -->
+    <string name="action_send_sos">SOS পাঠান</string>
+    <string name="action_i_am_safe">আমি নিরাপদ আছি</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_messages">বার্তা</string>
+    <string name="nav_nearby_devices">কাছের ডিভাইস</string>
+    <string name="nav_resources">সম্পদ বোর্ড</string>
+    <string name="nav_map">জরুরি মানচিত্র</string>
+    <string name="nav_mesh_network">মেশ নেটওয়ার্ক</string>
+    <string name="nav_sos">SOS</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="action_back">ফিরে যান</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_close">বন্ধ করুন</string>
+
+    <!-- Safe Check-in -->
+    <string name="checkin_dialog_title">নিরাপদ থাকার গোপন বার্তা পাঠান</string>
+    <string name="checkin_dialog_body">এন্ড-টু-এন্ড এনক্রিপ্ট করা "আমি নিরাপদ আছি" বার্তা কেবল আপনার যাচাইকৃত বিশ্বস্ত পরিচিতদের কাছে পাঠাবে। সবার জন্য প্রকাশ্যে নয়।</string>
+    <string name="checkin_no_trusted_contacts">কোনো যাচাইকৃত বিশ্বস্ত পরিচিতি নেই। আগে কাছের ডিভাইসে পেয়ার ও যাচাই করুন।</string>
+    <string name="checkin_note_label">ঐচ্ছিক নোট</string>
+    <string name="checkin_note_default">আমি বর্তমানে নিরাপদ আছি।</string>
+    <string name="checkin_include_location">সম্মতিসহ অবস্থান যোগ করুন</string>
+    <string name="checkin_send_button">বার্তা পাঠান (%1$d জন)</string>
+
+    <!-- Messages Screen -->
+    <string name="messages_title">বার্তা</string>
+    <string name="messages_broadcast_channel">পাবলিক মেশ চ্যানেল</string>
+    <string name="messages_broadcast_subtitle">কাছের ও রিলে ডিভাইসগুলো দেখতে পাবে</string>
+    <string name="messages_empty">এখনও কোনো বার্তা নেই। কাছের ডিভাইসে সংযোগ করুন বা পাবলিক মেশ চ্যানেল খুলুন।</string>
+    <string name="messages_compose_hint">বার্তা লিখুন (সর্বোচ্চ ৪০০০ অক্ষর)…</string>
+    <string name="messages_send">পাঠান</string>
+    <string name="messages_e2ee_verified">এন্ড-টু-এন্ড এনক্রিপ্টেড (HPKE) • যাচাইকৃত পরিচিতি</string>
+    <string name="messages_e2ee_unverified">এনক্রিপ্টেড, কিন্তু পরিচিতি অযাচাইকৃত — বিশ্বাস করার আগে QR বা সংক্ষিপ্ত কোড মিলিয়ে নিন</string>
+    <string name="messages_public_warning">পাবলিক ব্রডকাস্ট: মধ্যবর্তী রিলে ফোনগুলো এই বার্তা পড়তে পারে</string>
+    <string name="messages_hops_custody">হপ বাজেট: %1$d • রিলে হেফাজত: %2$d</string>
+    <string name="messages_missing_key_error">ব্যক্তিগত এনক্রিপ্টেড বার্তা পাঠানো সম্ভব নয়: প্রাপকের পাবলিক কী নেই।</string>
+
+    <!-- Nearby Devices Screen -->
+    <string name="nearby_title">কাছের ডিভাইস</string>
+    <string name="nearby_my_identity">আমার ডিভাইস পরিচয়</string>
+    <string name="nearby_show_qr">যাচাই QR কোড দেখান</string>
+    <string name="nearby_permissions_title">রেডিও ও বিজ্ঞপ্তির অনুমতি</string>
+    <string name="nearby_permissions_ok">অফলাইন মেশের জন্য প্রয়োজনীয় সব অনুমতি দেওয়া আছে।</string>
+    <string name="nearby_permissions_missing">অফলাইন খোঁজা ও রিলে করার জন্য ব্লুটুথ ও ওয়াই-ফাই অনুমতি প্রয়োজন।</string>
+    <string name="nearby_grant_permissions">অনুমতি দিন</string>
+    <string name="nearby_start_relay">খোঁজা ও রিলে শুরু করুন</string>
+    <string name="nearby_stop_relay">রেডিও বন্ধ করুন</string>
+    <string name="nearby_discovered_peers">কাছের পাওয়া ডিভাইস</string>
+    <string name="nearby_connected_peers">পরিচিত ও সংযুক্ত ডিভাইস</string>
+    <string name="nearby_no_discovered">এখনও কোনো ডিভাইস পাওয়া যায়নি। ব্লুটুথ ও ওয়াই-ফাই চালু রাখুন।</string>
+    <string name="nearby_no_known">এখনও কোনো পেয়ার করা ডিভাইস নেই।</string>
+    <string name="nearby_connect">সংযোগ করুন</string>
+    <string name="nearby_disconnect">বিচ্ছিন্ন করুন</string>
+    <string name="nearby_verify">যাচাই করুন</string>
+    <string name="nearby_trust_contact">বিশ্বস্ত পরিচিতি</string>
+    <string name="nearby_block">ব্লক করুন</string>
+    <string name="nearby_unblock">আনব্লক করুন</string>
+    <string name="nearby_open_chat">চ্যাট</string>
+    <string name="pairing_title">পেয়ারিং নিশ্চিত করুন</string>
+    <string name="pairing_body">%1$s গ্রহণ করার আগে উভয় ডিভাইসে এই কোডটি মিলিয়ে দেখুন:</string>
+    <string name="pairing_accept">কোড মিলেছে — গ্রহণ করুন</string>
+    <string name="pairing_reject">বাতিল করুন</string>
+    <string name="verify_dialog_title">পরিচিতি যাচাই করুন</string>
+    <string name="verify_dialog_instructions">%1$s-এর সাথে সামনাসামনি এই ১২-অক্ষরের কোড বা QR স্ক্যান মিলিয়ে দেখুন:</string>
+    <string name="verify_mark_verified">যাচাইকৃত হিসেবে চিহ্নিত করুন</string>
+
+    <!-- Mesh Network Screen -->
+    <string name="mesh_title">মেশ নেটওয়ার্ক</string>
+    <string name="mesh_incomplete_warning">অসম্পূর্ণ স্থানীয় চিত্র: এখানে কেবল এই ডিভাইস থেকে দেখা সংযোগ ও রিলে পথ দেখানো হয়েছে, সম্পূর্ণ নেটওয়ার্ক নয়।</string>
+    <string name="mesh_metrics_title">ল্যাব পরিমাপ মেট্রিক্স</string>
+    <string name="mesh_peers_title">দৃশ্যমান মেশ নোড</string>
+    <string name="mesh_sent_delivered">প্রেরিত: %1$d • পৌঁছেছে: %2$d • রিলে: %3$d</string>
+    <string name="mesh_ratio_latency">বিতরণ অনুপাত: %1$s • মধ্যমা: %2$s • p95: %3$s</string>
+    <string name="mesh_dedup_dropped">ডুপ্লিকেট বাদ: %1$d • অবৈধ বাদ: %2$d • সীমিত: %3$d</string>
+
+    <!-- SOS Screen -->
+    <string name="sos_title">SOS ও সহায়তা খুঁজুন</string>
+    <string name="sos_disclaimer">SOS কেবল রিলে সীমার মধ্যে থাকা ডিজাস্টারনেট ডিভাইসেই যায়। এগুলো অযাচাইকৃত বার্তা এবং ১১২/৯১১ বা সরকারি উদ্ধারকাজে পৌঁছায় না।</string>
+    <string name="sos_category_label">কী ধরনের সহায়তা প্রয়োজন</string>
+    <string name="sos_cat_medical">চিকিৎসা</string>
+    <string name="sos_cat_evacuation">উদ্ধার / সরিয়ে নেওয়া</string>
+    <string name="sos_cat_food_water">খাবার / জল</string>
+    <string name="sos_cat_other">অন্যান্য</string>
+    <string name="sos_details_label">বিস্তারিত তথ্য (ঐচ্ছিক — প্রকাশ্যে দেখা যাবে)</string>
+    <string name="sos_expiry_label">সতর্কতার মেয়াদ</string>
+    <string name="sos_location_label">সম্মতিসহ অবস্থান</string>
+    <string name="sos_precision_off">অবস্থান বন্ধ</string>
+    <string name="sos_precision_coarse">আনুমানিক (~১ কিমি)</string>
+    <string name="sos_precision_exact">সঠিক GNSS</string>
+    <string name="sos_fetch_fix">GNSS অবস্থান নিন</string>
+    <string name="sos_confirm_title">SOS ব্রডকাস্ট পাঠাবেন?</string>
+    <string name="sos_confirm_body">এটি কেবল কাছের অংশগ্রহণকারী ফোনে একটি অযাচাইকৃত SOS সতর্কতা পাঠাবে। এটি সরকারি জরুরি সেবায় যায় না। এগোবেন?</string>
+    <string name="sos_active_alerts">সক্রিয় SOS সতর্কতা</string>
+    <string name="sos_unverified_badge">অযাচাইকৃত কমিউনিটি সতর্কতা</string>
+    <string name="sos_custody_notice">%1$dটি ডিভাইসে সংরক্ষিত — উদ্ধার নিশ্চিতকরণ নয়</string>
+    <string name="sos_cancelled_badge">প্রেরক বাতিল করেছেন</string>
+    <string name="sos_cancel_my_alert">আমার SOS বাতিল করুন</string>
+    <string name="sos_official_help_title">যাচাইকৃত জরুরি হেল্পলাইন (সংরক্ষিত)</string>
+    <string name="sos_call_helpline">কল করুন %1$s</string>
+
+    <!-- Emergency Map Screen -->
+    <string name="map_title">জরুরি মানচিত্র</string>
+    <string name="map_route_warning">পুরনো বা অযাচাইকৃত তথ্যের ভিত্তিতে কোনো রাস্তা বা আশ্রয়কেন্দ্র নিরাপদ বলে ধরে নেবেন না।</string>
+    <string name="map_unavailable_offline">অফলাইন ভেক্টর মানচিত্র পাওয়া যায়নি — স্থানাঙ্ক, সময়, নির্ভুলতা ও সংরক্ষিত পিন দেখানো হচ্ছে।</string>
+    <string name="map_download_region">অফলাইন মানচিত্র ডাউনলোড করুন (ইন্টারনেট প্রয়োজন)</string>
+    <string name="map_saved_pins">সংরক্ষিত পিন (%1$d)</string>
+    <string name="map_no_pins">এখনও কোনো অবস্থানসহ SOS বা সম্পদ পিন সংরক্ষিত নেই।</string>
+    <string name="map_attribution">মানচিত্র তথ্য © OpenStreetMap / MapLibre অবদানকারী</string>
+
+    <!-- Resource Board Screen -->
+    <string name="resources_title">সম্পদ বোর্ড</string>
+    <string name="resources_post_new">সম্পদ তথ্য যোগ করুন</string>
+    <string name="resources_community_label">কমিউনিটি প্রদত্ত</string>
+    <string name="resources_authority_label">কর্তৃপক্ষ যাচাইকৃত</string>
+    <string name="resources_privacy_warning">অনুমতি ছাড়া ব্যক্তিগত আশ্রয়স্থলের সংবেদনশীল ঠিকানা প্রকাশ করবেন না।</string>
+    <string name="resources_cat_all">সব</string>
+    <string name="resources_cat_food">খাবার</string>
+    <string name="resources_cat_water">জল</string>
+    <string name="resources_cat_shelter">আশ্রয়</string>
+    <string name="resources_cat_medical">চিকিৎসা</string>
+    <string name="resources_cat_power">বিদ্যুৎ</string>
+    <string name="resources_cat_other">অন্যান্য</string>
+    <string name="resources_empty">এখনও কোনো সক্রিয় সম্পদ রিপোর্ট নেই।</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_alias_label">ডিভাইস প্রদর্শিত নাম</string>
+    <string name="settings_save_alias">নাম সংরক্ষণ করুন</string>
+    <string name="settings_language">Language / ভাষা / भाषा</string>
+    <string name="settings_relay_toggle">ব্যাকগ্রাউন্ড রিলে চালু করুন</string>
+    <string name="settings_relay_desc">দৃশ্যমান পরিষেবা চালু রাখে যাতে এই ফোন প্রতিবেশীদের এনক্রিপ্টেড ও SOS বার্তা পৌঁছে দিতে পারে।</string>
+    <string name="settings_duty_cycle">রেডিও স্ক্যানিং মোড</string>
+    <string name="settings_duty_low">লো পাওয়ার (ব্যাটারি সাশ্রয়)</string>
+    <string name="settings_duty_balanced">ভারসাম্যপূর্ণ</string>
+    <string name="settings_duty_active">অ্যাক্টিভ ড্রিল (নিরবচ্ছিন্ন)</string>
+    <string name="settings_emergency_mode">উচ্চ-কনট্রাস্ট জরুরি মোড</string>
+    <string name="settings_emergency_desc">উচ্চ কনট্রাস্ট, বড় লেখা এবং ন্যূনতম অ্যানিমেশন।</string>
+    <string name="settings_gateway_title">ঐচ্ছিক ইন্টারনেট গেটওয়ে (স্বাভাবিক অবস্থায় বন্ধ)</string>
+    <string name="settings_gateway_enable">গেটওয়ে সিঙ্ক সক্রিয় করুন</string>
+    <string name="settings_gateway_url">গেটওয়ে বেস URL (HTTPS)</string>
+    <string name="settings_gateway_token">গেটওয়ে বেয়ারার টোকেন</string>
+    <string name="settings_gateway_sync_now">এখন সিঙ্ক করুন</string>
+    <string name="settings_privacy_notice">গোপনীয়তা বিজ্ঞপ্তি: ব্যক্তিগত চ্যাট HPKE দিয়ে এনক্রিপ্ট করা থাকে, তবে রিলে ডিভাইসগুলো সময়, সংযোগ ও প্যাকেটের আকার বুঝতে পারে।</string>
+    <string name="settings_data_deletion">তথ্য মুছে ফেলা</string>
+    <string name="settings_clear_expired">মেয়াদোত্তীর্ণ তথ্য মুছুন</string>
+    <string name="settings_wipe_messages">সব বার্তা ও সারি মুছুন</string>
+    <string name="settings_reset_identity">ক্রিপ্টোগ্রাফিক পরিচয় রিসেট করুন</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_channel_name">ডিজাস্টারনেট মেশ রিলে</string>
+    <string name="notification_channel_desc">সক্রিয় অফলাইন পিয়ার খোঁজা ও বার্তা রিলের অবস্থা দেখায়</string>
+    <string name="notification_relay_title">ডিজাস্টারনেট রিলে সক্রিয়</string>
+    <string name="notification_relay_text">%1$dটি সংযুক্ত • %2$dটি সারিবদ্ধ • মোড: %3$s</string>
+    <string name="notification_stop_action">রিলে বন্ধ করুন</string>
+</resources>
